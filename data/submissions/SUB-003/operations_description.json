@@ -1,0 +1,26 @@
+{
+  "document_type": "operations_description",
+  "submission_id": "SUB-003",
+  "operations_summary": "Warehousing and logistics operations including receiving, storage, and distribution of third-party goods. Business also provides fulfillment services for e-commerce clients.",
+  "premises": [
+    {
+      "address": "500 Commerce Dr, Dallas, TX 75201",
+      "occupancy": "warehouse_distribution",
+      "square_footage": 50000,
+      "annual_payroll": 4200000,
+      "employees_on_premises": 120
+    }
+  ],
+  "subcontractors_used": false,
+  "products_sold": false,
+  "completed_operations_exposure": true,
+  "states_of_operation": ["TX", "OK", "LA"],
+  "prior_losses": {
+    "policy_period": "2023-2026",
+    "total_claims": 2,
+    "total_incurred": 48000,
+    "largest_loss": 32000,
+    "loss_ratio": 0.14,
+    "claim_types": ["slip_and_fall", "property_damage_to_third_party"]
+  }
+}

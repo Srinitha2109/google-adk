@@ -1,0 +1,32 @@
+{
+  "document_type": "loss_history",
+  "submission_id": "SUB-003",
+  "policy_period_start": "2023-07-15",
+  "policy_period_end": "2026-07-15",
+  "carrier": "Hartford Insurance",
+  "line_of_business": "general_liability",
+  "claims": [
+    {
+      "claim_number": "HL-2024-0012",
+      "date_of_loss": "2024-03-10",
+      "claim_type": "slip_and_fall",
+      "status": "closed",
+      "paid_amount": 32000,
+      "reserved_amount": 0,
+      "description": "Third-party slip and fall on warehouse premises."
+    },
+    {
+      "claim_number": "HL-2025-0047",
+      "date_of_loss": "2025-08-22",
+      "claim_type": "property_damage_to_third_party",
+      "status": "closed",
+      "paid_amount": 16000,
+      "reserved_amount": 0,
+      "description": "Damage to client goods during storage handling."
+    }
+  ],
+  "total_claims": 2,
+  "total_incurred": 48000,
+  "largest_loss": 32000,
+  "loss_ratio": 0.14
+}

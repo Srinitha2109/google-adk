@@ -1,0 +1,19 @@
+{
+  "document_type": "application",
+  "submission_id": "SUB-003",
+  "insured_name": "Sunrise Logistics and Storage",
+  "business_type": "logistics_and_warehousing",
+  "industry_sic": "4220",
+  "annual_revenue": 33000000,
+  "employee_count": 210,
+  "effective_date": "2026-07-15",
+  "requested_coverage": ["general_liability"],
+  "requested_limits": {
+    "per_occurrence": 1000000,
+    "general_aggregate": 2000000,
+    "products_completed_operations_aggregate": 2000000,
+    "personal_advertising_injury": 1000000
+  },
+  "years_in_business": 9,
+  "prior_carrier": "Hartford Insurance"
+}
